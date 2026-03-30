@@ -1,0 +1,21 @@
+@model TotpAuth.Models.ViewModels.TotpVerifyViewModel
+@{
+    ViewData["Title"] = "Two-Factor Verification";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <h2>Two-Factor Verification</h2>
+        <p>Enter the 6-digit code from your authenticator app.</p>
+        <hr />
+        <form asp-action="VerifyCode" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="Code" class="form-label">Authentication Code</label>
+                <input asp-for="Code" class="form-control" maxlength="6" placeholder="000000" autocomplete="off" autofocus />
+                <span asp-validation-for="Code" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Verify</button>
+        </form>
+    </div>
+</div>

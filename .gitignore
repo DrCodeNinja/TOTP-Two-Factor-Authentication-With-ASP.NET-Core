@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+## IDE
+.vs/
+.vscode/
+*.swp
+*~
+
+## Rider
+.idea/
+
+## Secrets
+appsettings.Development.json
+
+## Data Protection keys
+DataProtection-Keys/
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Claude
+.claude/
